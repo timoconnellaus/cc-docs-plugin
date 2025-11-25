@@ -1,0 +1,15 @@
+{
+  "name": "docs-manager-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run plugins/docs-manager/skills/docs/src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "test:watch": "bun test --watch"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}

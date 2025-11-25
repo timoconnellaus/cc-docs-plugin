@@ -1,0 +1,13 @@
+export { validateCommand } from "./validate";
+export type { ValidateCommandOptions } from "./validate";
+export { updateCommand } from "./update";
+export type { UpdateCommandOptions } from "./update";
+export { templateCommand } from "./template";
+export type { TemplateCommandOptions } from "./template";
+export { matchCommand } from "./match";
+export type { MatchCommandOptions } from "./match";
+export { globMatchCommand } from "./glob-match";
+export type { GlobMatchCommandOptions } from "./glob-match";
+export { suggestUpdateCommand } from "./suggest-update";
+export type { SuggestUpdateCommandOptions } from "./suggest-update";
+export { showDocsCommand } from "./show-docs";

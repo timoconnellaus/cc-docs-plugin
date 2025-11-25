@@ -1,0 +1,13 @@
+{
+  "name": "docs-manager-marketplace",
+  "owner": {
+    "name": "Your Name"
+  },
+  "plugins": [
+    {
+      "name": "docs-manager",
+      "source": "./plugins/docs-manager",
+      "description": "Manages and injects documentation context into Claude Code sessions"
+    }
+  ]
+}
